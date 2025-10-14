@@ -21,8 +21,6 @@ The zeus module will display to all players on the server.
 ![](https://github.com/21stNC-Mod-Development-Team/Mission-Support-Git/blob/main/wiki/showcases/chapterTitle_zeus.gif)
 
 ## Area Heal (Legion Core)
-***Not yet implemented, will be in next LS update***
-
 Eden module that fully heals players when they enter the area. Useful for (de)briefing areas.
 
 ## No Freefall Zone (Legion Battlefields)
