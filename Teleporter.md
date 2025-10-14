@@ -1,8 +1,8 @@
 ## Basic
 
-Thes scripts add an action to an object to teleport players to a different position. Change `door_exit` to the variable name of whatever object players should be teleported to. They can just be pasted into an object's Eden init box.
+Thes scripts add an action to an object to teleport players to a different position. Change `door_exit` to the variable name of whatever object players should be teleported to. You can change the `"Teleport"` text to whatever makes sense, like "Open Door" or "Use Elevator", etc.
 
-You can change the `"Teleport"` text to whatever makes sense, like "Open Door" or "Use Elevator", etc.
+**These can be placed into an object's init box.**
 
 ```sqf
 this addAction ["Teleport", {
