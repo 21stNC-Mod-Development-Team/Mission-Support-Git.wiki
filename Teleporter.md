@@ -5,7 +5,9 @@ Thes scripts add an action to an object to teleport players to a different posit
 You can change the `"Teleport"` text to whatever makes sense, like "Open Door" or "Use Elevator", etc.
 
 ```sqf
-this addAction ["Teleport", { (_this select 1) setPosASL (getPosASL door_exit) }, nil, 1.5, true, true, "", "true", 5];
+this addAction ["Teleport", {
+    (_this select 1) setPosASL (getPosASL door_exit)
+}, nil, 1.5, true, true, "", "true", 5];
 ```
 
 ## Fade In/Out with Sound
