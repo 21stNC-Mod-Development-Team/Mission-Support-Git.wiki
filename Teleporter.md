@@ -1,6 +1,6 @@
 ## Basic
 
-Thes scripts add an action to an object to teleport players to a different position. Change `door_exit` to the variable name of whatever object players should be teleported to. You can change the `"Teleport"` text to whatever makes sense, like "Open Door" or "Use Elevator", etc.
+Thes scripts add an action to an object to teleport players to a different position. Change `door_exit` to the variable name of whatever object players should be teleported to. You can change the `"Teleport"` text to whatever makes sense, like "Open Door" or "Use Elevator", etc. To change which way the player is facing, rotate whatever object you're using as the exit.
 
 **These can be placed into an object's init box.**
 
