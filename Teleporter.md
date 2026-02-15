@@ -7,8 +7,8 @@ Thes scripts add an action to an object to teleport players to a different posit
 ```sqf
 this addAction ["Teleport", {
     params ["", "_caller"];
-    _caller setPosASL (getPosASL door_exit);
     _caller setDir (getDir door_exit);
+    _caller setPosASL (getPosASL door_exit);
 }, nil, 1.5, true, true, "", "true", 5];
 ```
 
