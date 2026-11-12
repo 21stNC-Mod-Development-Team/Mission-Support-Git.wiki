@@ -16,7 +16,7 @@ class CfgSounds {
         NCA_titles[] = { // Custom subtitles, must be in format of {time1, text1, time2, text2}
             0, "Displayed immediately",
             5, "Displayed after 5 seconds",
-            6, "", // Hides the text after 1 second
+            6, "" // Hides the text after 1 second
         };
     };
 };
