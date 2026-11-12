@@ -3,7 +3,9 @@ Scripts relating to displaying text and playing sound effects.
 ## Play Sound with Subtitles
 This will play a given sound from `CfgSounds` (either defined in a mod or the mission), and also display subtitles with it. Vanilla has this functionality but the timing is inconsistent and changing later text will affect text before it, so we've made our own version to fix the logic.
 
-There's two required parts, first off the sound config. You can read more on CfgSounds on the Arma 3 Wiki https://community.bistudio.com/wiki/Description.ext#CfgSounds. The script also supports Structured Text, which allows for additional formatting such as text size, text color, images, etc. See https://community.bistudio.com/wiki/Structured_Text for more information
+There's two required parts, first off the sound config. You can read more on CfgSounds on the Arma 3 Wiki https://community.bistudio.com/wiki/Description.ext#CfgSounds.
+
+The script also supports Structured Text, which allows for additional formatting such as text size, text color, images, etc. See https://community.bistudio.com/wiki/Structured_Text for more information
 ```cpp
 class CfgSounds {
     class MySound {
